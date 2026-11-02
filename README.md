@@ -86,7 +86,7 @@ reviewed and approved (or edited) every change to the text and graphics on scree
 game before it went in. Where a description says what an item or event actually does, that
 was checked against the game's code.
 
-This isn't a machine translation. The patch starts from the original English release and
+This isn't a re-translation. The patch starts from the original English release and
 only changes what needed it, with the Japanese release as a reference where the English
 was unclear.
 
